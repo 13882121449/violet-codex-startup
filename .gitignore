@@ -1,0 +1,30 @@
+# 只发布当前主题用到的源码、素材、说明和选定的构图预览。
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/1214_暮港深色主题_v1.txt
+!/1214_暮港来信使用说明_v3.md
+!/1214_多屏适配与验收_v4.md
+!/src/
+!/assets/
+!/验证/
+/验证/*
+!/验证/1214_多屏构图校验_v4.png
+
+# 运行时偏好、日志、凭据与本机编译产物。
+*.log
+*.ini
+.env*
+*.pfx
+*.pem
+*.key
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.exp
+*.user
+.vs/
+node_modules/
